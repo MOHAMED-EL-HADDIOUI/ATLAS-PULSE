@@ -1,0 +1,2727 @@
+{
+ "version": 1,
+ "feeds": [
+  {
+   "id": "bbc-world",
+   "name": "BBC News",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "language": "en",
+   "countries": [
+    "GB"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "bbc-home",
+   "name": "BBC News",
+   "url": "https://feeds.bbci.co.uk/news/rss.xml",
+   "language": "en",
+   "countries": [
+    "GB"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "language": "en",
+   "countries": [
+    "QA"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "france24-en",
+   "name": "France 24",
+   "url": "https://www.france24.com/en/rss",
+   "language": "en",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "france24-fr",
+   "name": "France 24",
+   "url": "https://www.france24.com/fr/rss",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "france24-ar",
+   "name": "France 24",
+   "url": "https://www.france24.com/ar/rss",
+   "language": "ar",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dw-en-world",
+   "name": "Deutsche Welle",
+   "url": "https://rss.dw.com/rdf/rss-en-world",
+   "language": "en",
+   "countries": [
+    "DE"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dw-en-all",
+   "name": "Deutsche Welle",
+   "url": "https://rss.dw.com/rdf/rss-en-all",
+   "language": "en",
+   "countries": [
+    "DE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "npr-world",
+   "name": "NPR",
+   "url": "https://feeds.npr.org/1004/rss.xml",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "npr-news",
+   "name": "NPR",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "cnn-world",
+   "name": "CNN",
+   "url": "http://rss.cnn.com/rss/edition_world.rss",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nyt-world",
+   "name": "The New York Times",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nyt-home",
+   "name": "The New York Times",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "un-news",
+   "name": "UN News",
+   "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+   "language": "en",
+   "countries": [],
+   "regions": [],
+   "scope": "global",
+   "official": true,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "rfi-en",
+   "name": "RFI",
+   "url": "https://www.rfi.fr/en/rss",
+   "language": "en",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "rfi-fr",
+   "name": "RFI",
+   "url": "https://www.rfi.fr/fr/rss",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "euronews",
+   "name": "Euronews",
+   "url": "https://www.euronews.com/rss?level=theme&name=news",
+   "language": "en",
+   "countries": [],
+   "regions": [
+    "Europe"
+   ],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "bbc-arabic",
+   "name": "BBC Arabic",
+   "url": "https://feeds.bbci.co.uk/arabic/rss.xml",
+   "language": "ar",
+   "countries": [
+    "GB"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "sky-world",
+   "name": "Sky News",
+   "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+   "language": "en",
+   "countries": [
+    "GB"
+   ],
+   "regions": [],
+   "scope": "global",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "sky-home",
+   "name": "Sky News",
+   "url": "https://feeds.skynews.com/feeds/rss/home.xml",
+   "language": "en",
+   "countries": [
+    "GB"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ft-home",
+   "name": "Financial Times",
+   "url": "https://www.ft.com/rss/home",
+   "language": "en",
+   "countries": [
+    "GB"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "hespress-ar",
+   "name": "Hespress",
+   "url": "https://www.hespress.com/feed",
+   "language": "ar",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "hespress-fr",
+   "name": "Hespress",
+   "url": "https://fr.hespress.com/feed",
+   "language": "fr",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "medias24",
+   "name": "Medias24",
+   "url": "https://medias24.com/feed/",
+   "language": "fr",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lavieeco",
+   "name": "La Vie Éco",
+   "url": "https://www.lavieeco.com/feed/",
+   "language": "fr",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "yabiladi",
+   "name": "Yabiladi",
+   "url": "https://www.yabiladi.com/rss/",
+   "language": "fr",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "north-africa-post",
+   "name": "North Africa Post",
+   "url": "https://northafricapost.com/feed/",
+   "language": "en",
+   "countries": [
+    "MA"
+   ],
+   "regions": [
+    "Africa"
+   ],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "barlamane",
+   "name": "Barlamane",
+   "url": "https://www.barlamane.com/feed/",
+   "language": "ar",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "challenge-ma",
+   "name": "Challenge.ma",
+   "url": "https://www.challenge.ma/feed/",
+   "language": "fr",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ledesk",
+   "name": "Le Desk",
+   "url": "https://ledesk.ma/feed/",
+   "language": "fr",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "map-en",
+   "name": "Maghreb Arabe Presse (MAP)",
+   "url": "https://www.mapnews.ma/en/rss",
+   "language": "en",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": true,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "map-ar",
+   "name": "وكالة المغرب العربي للأنباء (MAP)",
+   "url": "https://www.mapnews.ma/ar/rss",
+   "language": "ar",
+   "countries": [
+    "MA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": true,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lemonde-une",
+   "name": "Le Monde",
+   "url": "https://www.lemonde.fr/rss/une.xml",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lemonde-intl",
+   "name": "Le Monde",
+   "url": "https://www.lemonde.fr/international/rss_full.xml",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lefigaro",
+   "name": "Le Figaro",
+   "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "francetvinfo",
+   "name": "France Télévisions",
+   "url": "https://www.francetvinfo.fr/titres.rss",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lexpress",
+   "name": "L'Express",
+   "url": "https://www.lexpress.fr/rss/lexpress.xml",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "courrier-intl",
+   "name": "Courrier International",
+   "url": "https://www.courrierinternational.com/feed/all/rss.xml",
+   "language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "arabnews",
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/rss.xml",
+   "language": "en",
+   "countries": [
+    "SA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "arabnews-me",
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/taxonomy/term/2/feed",
+   "language": "en",
+   "countries": [
+    "SA"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "thenational",
+   "name": "The National",
+   "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+   "language": "en",
+   "countries": [
+    "AE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "mee",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/rss",
+   "language": "en",
+   "countries": [],
+   "regions": [
+    "Middle East"
+   ],
+   "scope": "regional",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "mem",
+   "name": "Middle East Monitor",
+   "url": "https://www.middleeastmonitor.com/feed/",
+   "language": "en",
+   "countries": [],
+   "regions": [
+    "Middle East"
+   ],
+   "scope": "regional",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "haaretz",
+   "name": "Haaretz",
+   "url": "https://www.haaretz.com/srv/haaretz-latest-headlines",
+   "language": "en",
+   "countries": [
+    "IL"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "tehrantimes",
+   "name": "Tehran Times",
+   "url": "https://www.tehrantimes.com/rss",
+   "language": "en",
+   "countries": [
+    "IR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": true,
+   "category_focus": null,
+   "note": "Iranian state-affiliated outlet"
+  },
+  {
+   "id": "dailynewsegypt",
+   "name": "Daily News Egypt",
+   "url": "https://www.dailynewsegypt.com/feed/",
+   "language": "en",
+   "countries": [
+    "EG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dohanews",
+   "name": "Doha News",
+   "url": "https://dohanews.co/feed/",
+   "language": "en",
+   "countries": [
+    "QA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "royanews",
+   "name": "Roya News",
+   "url": "https://en.royanews.tv/rss",
+   "language": "en",
+   "countries": [
+    "JO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "hurriyet",
+   "name": "Hürriyet Daily News",
+   "url": "https://www.hurriyetdailynews.com/rss",
+   "language": "en",
+   "countries": [
+    "TR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "aa-en",
+   "name": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+   "language": "en",
+   "countries": [
+    "TR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": true,
+   "category_focus": null,
+   "note": "Turkish state-run news agency"
+  },
+  {
+   "id": "972mag",
+   "name": "+972 Magazine",
+   "url": "https://972mag.com/feed/",
+   "language": "en",
+   "countries": [
+    "IL"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "sana-en",
+   "name": "SANA",
+   "url": "https://sana.sy/en/?feed=rss2",
+   "language": "en",
+   "countries": [
+    "SY"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": true,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": true,
+   "category_focus": null,
+   "note": "Syrian state news agency"
+  },
+  {
+   "id": "enabbaladi",
+   "name": "Enab Baladi",
+   "url": "https://english.enabbaladi.net/feed/",
+   "language": "en",
+   "countries": [
+    "SY"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "libyaherald",
+   "name": "Libya Herald",
+   "url": "https://libyaherald.com/feed/",
+   "language": "en",
+   "countries": [
+    "LY"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "tsa-algerie",
+   "name": "TSA Algérie",
+   "url": "https://www.tsa-algerie.com/feed/",
+   "language": "fr",
+   "countries": [
+    "DZ"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dabanga",
+   "name": "Radio Dabanga",
+   "url": "https://www.dabangasudan.org/en/feed",
+   "language": "en",
+   "countries": [
+    "SD"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "saharamedias",
+   "name": "Sahara Media",
+   "url": "https://saharamedias.net/feed/",
+   "language": "ar",
+   "countries": [
+    "MR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "africanews",
+   "name": "Africanews",
+   "url": "https://www.africanews.com/feed/rss",
+   "language": "en",
+   "countries": [],
+   "regions": [
+    "Africa"
+   ],
+   "scope": "regional",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "jeuneafrique",
+   "name": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/feed/",
+   "language": "fr",
+   "countries": [],
+   "regions": [
+    "Africa"
+   ],
+   "scope": "regional",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "africareport",
+   "name": "The Africa Report",
+   "url": "https://www.theafricareport.com/feed/",
+   "language": "en",
+   "countries": [],
+   "regions": [
+    "Africa"
+   ],
+   "scope": "regional",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "sabcnews",
+   "name": "SABC News",
+   "url": "https://www.sabcnews.com/sabcnews/feed/",
+   "language": "en",
+   "countries": [
+    "ZA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "iol",
+   "name": "IOL",
+   "url": "https://www.iol.co.za/rss",
+   "language": "en",
+   "countries": [
+    "ZA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "premiumtimes",
+   "name": "Premium Times",
+   "url": "https://www.premiumtimesng.com/feed",
+   "language": "en",
+   "countries": [
+    "NG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "punchng",
+   "name": "Punch",
+   "url": "https://punchng.com/feed/",
+   "language": "en",
+   "countries": [
+    "NG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "vanguardngr",
+   "name": "Vanguard",
+   "url": "https://www.vanguardngr.com/feed/",
+   "language": "en",
+   "countries": [
+    "NG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dailypost-ng",
+   "name": "Daily Post",
+   "url": "https://dailypost.ng/feed/",
+   "language": "en",
+   "countries": [
+    "NG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "myjoyonline",
+   "name": "MyJoyOnline",
+   "url": "https://www.myjoyonline.com/feed/",
+   "language": "en",
+   "countries": [
+    "GH"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "garoweonline",
+   "name": "Garowe Online",
+   "url": "https://www.garoweonline.com/en/rss",
+   "language": "en",
+   "countries": [
+    "SO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dailynews-tz",
+   "name": "Daily News Tanzania",
+   "url": "https://dailynews.co.tz/feed/",
+   "language": "en",
+   "countries": [
+    "TZ"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "newsday-zw",
+   "name": "NewsDay",
+   "url": "https://www.newsday.co.zw/feed/",
+   "language": "en",
+   "countries": [
+    "ZW"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "journalducameroun",
+   "name": "Journal du Cameroun",
+   "url": "https://www.journalducameroun.com/feed/",
+   "language": "fr",
+   "countries": [
+    "CM"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "maliactu",
+   "name": "Mali Actu",
+   "url": "https://maliactu.net/feed/",
+   "language": "fr",
+   "countries": [
+    "ML"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "tchadinfos",
+   "name": "Tchadinfos",
+   "url": "https://tchadinfos.com/feed/",
+   "language": "fr",
+   "countries": [
+    "TD"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dw-de",
+   "name": "Deutsche Welle",
+   "url": "https://rss.dw.com/rdf/rss-de-all",
+   "language": "de",
+   "countries": [
+    "DE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "tagesschau",
+   "name": "tagesschau",
+   "url": "https://www.tagesschau.de/xml/rss2/",
+   "language": "de",
+   "countries": [
+    "DE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "zeit",
+   "name": "Die Zeit",
+   "url": "https://newsfeed.zeit.de/index",
+   "language": "de",
+   "countries": [
+    "DE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "sueddeutsche",
+   "name": "Süddeutsche Zeitung",
+   "url": "https://rss.sueddeutsche.de/rss/Topthemen",
+   "language": "de",
+   "countries": [
+    "DE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "elpais",
+   "name": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+   "language": "es",
+   "countries": [
+    "ES"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "elmundo",
+   "name": "El Mundo",
+   "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+   "language": "es",
+   "countries": [
+    "ES"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lavanguardia",
+   "name": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/rss/home.xml",
+   "language": "es",
+   "countries": [
+    "ES"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ansa",
+   "name": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml",
+   "language": "it",
+   "countries": [
+    "IT"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "corriere",
+   "name": "Corriere della Sera",
+   "url": "https://xml2.corriereobjects.it/rss/homepage.xml",
+   "language": "it",
+   "countries": [
+    "IT"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "rainews",
+   "name": "Rai News",
+   "url": "https://www.rainews.it/rss/tutti",
+   "language": "it",
+   "countries": [
+    "IT"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nos",
+   "name": "NOS",
+   "url": "https://feeds.nos.nl/nosnieuwsalgemeen",
+   "language": "nl",
+   "countries": [
+    "NL"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "telegraaf",
+   "name": "De Telegraaf",
+   "url": "https://www.telegraaf.nl/rss",
+   "language": "nl",
+   "countries": [
+    "NL"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "hln",
+   "name": "Het Laatste Nieuws",
+   "url": "https://www.hln.be/rss.xml",
+   "language": "nl",
+   "countries": [
+    "BE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "svt",
+   "name": "SVT Nyheter",
+   "url": "https://www.svt.se/rss.xml",
+   "language": "sv",
+   "countries": [
+    "SE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dn",
+   "name": "Dagens Nyheter",
+   "url": "https://www.dn.se/rss/",
+   "language": "sv",
+   "countries": [
+    "SE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nrk",
+   "name": "NRK",
+   "url": "https://www.nrk.no/toppsaker.rss",
+   "language": "no",
+   "countries": [
+    "NO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "aftenposten",
+   "name": "Aftenposten",
+   "url": "https://www.aftenposten.no/rss",
+   "language": "no",
+   "countries": [
+    "NO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dr-nyheder",
+   "name": "DR Nyheder",
+   "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
+   "language": "da",
+   "countries": [
+    "DK"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "kyivpost",
+   "name": "Kyiv Post",
+   "url": "https://www.kyivpost.com/feed",
+   "language": "en",
+   "countries": [
+    "UA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dennikn",
+   "name": "Denník N",
+   "url": "https://dennikn.sk/feed/",
+   "language": "sk",
+   "countries": [
+    "SK"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "telex",
+   "name": "Telex",
+   "url": "https://telex.hu/rss",
+   "language": "hu",
+   "countries": [
+    "HU"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "hotnews",
+   "name": "HotNews",
+   "url": "https://hotnews.ro/feed",
+   "language": "ro",
+   "countries": [
+    "RO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "naftemporiki",
+   "name": "Naftemporiki",
+   "url": "https://www.naftemporiki.gr/feed/",
+   "language": "el",
+   "countries": [
+    "GR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "eu-press",
+   "name": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+   "language": "en",
+   "countries": [],
+   "regions": [
+    "Europe"
+   ],
+   "scope": "regional",
+   "official": true,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "gov-uk",
+   "name": "GOV.UK",
+   "url": "https://www.gov.uk/search/news-and-communications.atom",
+   "language": "en",
+   "countries": [
+    "GB"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": true,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "toi-top",
+   "name": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "toi-world",
+   "name": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "thehindu-national",
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "thehindu-intl",
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ht-india",
+   "name": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ie-india",
+   "name": "The Indian Express",
+   "url": "https://indianexpress.com/section/india/feed/",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ie-world",
+   "name": "The Indian Express",
+   "url": "https://indianexpress.com/section/world/feed/",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ndtv",
+   "name": "NDTV",
+   "url": "https://feeds.feedburner.com/ndtvnews-top-stories",
+   "language": "en",
+   "countries": [
+    "IN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dawn",
+   "name": "Dawn",
+   "url": "https://www.dawn.com/feeds/home",
+   "language": "en",
+   "countries": [
+    "PK"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "geo-tv",
+   "name": "Geo News",
+   "url": "https://www.geo.tv/rss/1/1",
+   "language": "en",
+   "countries": [
+    "PK"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dailystar-bd",
+   "name": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/rss.xml",
+   "language": "en",
+   "countries": [
+    "BD"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nikkei-asia",
+   "name": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/rss/feed/nar",
+   "language": "en",
+   "countries": [
+    "JP"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "japantimes",
+   "name": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/feed/",
+   "language": "en",
+   "countries": [
+    "JP"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nhk",
+   "name": "NHK",
+   "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+   "language": "ja",
+   "countries": [
+    "JP"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "koreatimes",
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/www/rss/rss.xml",
+   "language": "en",
+   "countries": [
+    "KR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "scmp",
+   "name": "South China Morning Post",
+   "url": "https://www.scmp.com/rss/91/feed",
+   "language": "en",
+   "countries": [
+    "HK"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "cna",
+   "name": "CNA",
+   "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+   "language": "en",
+   "countries": [
+    "SG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "straitstimes-world",
+   "name": "The Straits Times",
+   "url": "https://www.straitstimes.com/news/world/rss.xml",
+   "language": "en",
+   "countries": [
+    "SG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "vnexpress",
+   "name": "VnExpress",
+   "url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
+   "language": "vi",
+   "countries": [
+    "VN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "vnexpress-intl",
+   "name": "VnExpress International",
+   "url": "https://e.vnexpress.net/rss/news.rss",
+   "language": "en",
+   "countries": [
+    "VN"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "rappler",
+   "name": "Rappler",
+   "url": "https://www.rappler.com/feed/",
+   "language": "en",
+   "countries": [
+    "PH"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "malaymail",
+   "name": "Malay Mail",
+   "url": "https://www.malaymail.com/feed/rss/malaysia",
+   "language": "en",
+   "countries": [
+    "MY"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "akipress",
+   "name": "AKIpress",
+   "url": "https://akipress.com/rss/news.rss",
+   "language": "en",
+   "countries": [
+    "KG"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "abc-au",
+   "name": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+   "language": "en",
+   "countries": [
+    "AU"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "abc-au-world",
+   "name": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
+   "language": "en",
+   "countries": [
+    "AU"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "smh",
+   "name": "The Sydney Morning Herald",
+   "url": "https://www.smh.com.au/rss/feed.xml",
+   "language": "en",
+   "countries": [
+    "AU"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "sbs-au",
+   "name": "SBS News",
+   "url": "https://www.sbs.com.au/news/topic/latest/feed",
+   "language": "en",
+   "countries": [
+    "AU"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "stuff-nz",
+   "name": "Stuff",
+   "url": "https://www.stuff.co.nz/rss",
+   "language": "en",
+   "countries": [
+    "NZ"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "islands-business",
+   "name": "Islands Business",
+   "url": "https://islandsbusiness.com/feed/",
+   "language": "en",
+   "countries": [],
+   "regions": [
+    "Oceania"
+   ],
+   "scope": "regional",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "wapo-national",
+   "name": "The Washington Post",
+   "url": "https://feeds.washingtonpost.com/rss/national",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "pbs",
+   "name": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "abcnews",
+   "name": "ABC News",
+   "url": "https://abcnews.go.com/abcnews/topstories",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nbcnews",
+   "name": "NBC News",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "politico",
+   "name": "Politico",
+   "url": "https://rss.politico.com/politics-news.xml",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": "politics",
+   "note": ""
+  },
+  {
+   "id": "thehill",
+   "name": "The Hill",
+   "url": "https://thehill.com/feed/",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "vox",
+   "name": "Vox",
+   "url": "https://www.vox.com/rss/index.xml",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "texastribune",
+   "name": "The Texas Tribune",
+   "url": "https://www.texastribune.org/feeds/main/",
+   "language": "en",
+   "countries": [
+    "US"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "cbc-top",
+   "name": "CBC News",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+   "language": "en",
+   "countries": [
+    "CA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "cbc-world",
+   "name": "CBC News",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+   "language": "en",
+   "countries": [
+    "CA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "globe-mail",
+   "name": "The Globe and Mail",
+   "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/?outputType=xml",
+   "language": "en",
+   "countries": [
+    "CA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "ledevoir",
+   "name": "Le Devoir",
+   "url": "https://www.ledevoir.com/rss/manchettes.xml",
+   "language": "fr",
+   "countries": [
+    "CA"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "mexiconewsdaily",
+   "name": "Mexico News Daily",
+   "url": "https://mexiconewsdaily.com/feed/",
+   "language": "en",
+   "countries": [
+    "MX"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "expansion-mx",
+   "name": "Expansión",
+   "url": "https://expansion.mx/rss",
+   "language": "es",
+   "countries": [
+    "MX"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "prensalibre",
+   "name": "Prensa Libre",
+   "url": "https://www.prensalibre.com/feed/",
+   "language": "es",
+   "countries": [
+    "GT"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "nacion-cr",
+   "name": "La Nación",
+   "url": "https://www.nacion.com/rss/",
+   "language": "es",
+   "countries": [
+    "CR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "gleaner",
+   "name": "Jamaica Gleaner",
+   "url": "https://jamaica-gleaner.com/feed/rss.xml",
+   "language": "en",
+   "countries": [
+    "JM"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "dominicantoday",
+   "name": "Dominican Today",
+   "url": "https://dominicantoday.com/feed/",
+   "language": "en",
+   "countries": [
+    "DO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "14ymedio",
+   "name": "14ymedio",
+   "url": "https://www.14ymedio.com/rss/",
+   "language": "es",
+   "countries": [
+    "CU"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "oncubanews",
+   "name": "OnCuba News",
+   "url": "https://oncubanews.com/feed/",
+   "language": "es",
+   "countries": [
+    "CU"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "g1",
+   "name": "G1",
+   "url": "https://g1.globo.com/rss/g1/",
+   "language": "pt",
+   "countries": [
+    "BR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": true,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "clarin",
+   "name": "Clarín",
+   "url": "https://www.clarin.com/rss/lo-ultimo/",
+   "language": "es",
+   "countries": [
+    "AR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lanacion-ar",
+   "name": "La Nación",
+   "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+   "language": "es",
+   "countries": [
+    "AR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "perfil",
+   "name": "Perfil",
+   "url": "https://www.perfil.com/feed",
+   "language": "es",
+   "countries": [
+    "AR"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "elespectador",
+   "name": "El Espectador",
+   "url": "https://www.elespectador.com/feed/",
+   "language": "es",
+   "countries": [
+    "CO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "lasillavacia",
+   "name": "La Silla Vacía",
+   "url": "https://www.lasillavacia.com/feed/",
+   "language": "es",
+   "countries": [
+    "CO"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "rpp",
+   "name": "RPP Noticias",
+   "url": "https://rpp.pe/feed",
+   "language": "es",
+   "countries": [
+    "PE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "elnacional-ve",
+   "name": "El Nacional",
+   "url": "https://www.elnacional.com/feed/",
+   "language": "es",
+   "countries": [
+    "VE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "talcual",
+   "name": "TalCual",
+   "url": "https://talcualdigital.com/feed/",
+   "language": "es",
+   "countries": [
+    "VE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "runrun",
+   "name": "Runrun.es",
+   "url": "https://runrun.es/feed/",
+   "language": "es",
+   "countries": [
+    "VE"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "eluniverso",
+   "name": "El Universo",
+   "url": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml",
+   "language": "es",
+   "countries": [
+    "EC"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "elcomercio-ec",
+   "name": "El Comercio",
+   "url": "https://www.elcomercio.com/feed/",
+   "language": "es",
+   "countries": [
+    "EC"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 2,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  },
+  {
+   "id": "elpais-uy",
+   "name": "El País",
+   "url": "https://www.elpais.com.uy/rss/",
+   "language": "es",
+   "countries": [
+    "UY"
+   ],
+   "regions": [],
+   "scope": "country",
+   "official": false,
+   "tier": 1,
+   "global_home": false,
+   "state_affiliated": false,
+   "category_focus": null,
+   "note": ""
+  }
+ ]
+}

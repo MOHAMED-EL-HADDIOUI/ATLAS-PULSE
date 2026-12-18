@@ -1,0 +1,39 @@
+# dependencies & build output
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# local databases & caches
+*.db
+*.db-shm
+*.db-wal
+.cache/
+.shots/
+
+# env & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# test artifacts
+e2e/test-results/
+playwright-report/
+test-results/
+
+# misc
+.DS_Store
+Thumbs.db
+*.log

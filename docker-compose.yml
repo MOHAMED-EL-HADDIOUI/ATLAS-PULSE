@@ -1,0 +1,77 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: atlas
+      POSTGRES_PASSWORD: atlas
+      POSTGRES_DB: atlas
+    ports:
+      - "5432:5432"
+    volumes:
+      - atlas_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlas -d atlas"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - atlas_redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  backend:
+    build:
+      context: ./backend
+    environment:
+      APP_ENV: production
+      DATABASE_URL: postgresql+asyncpg://atlas:atlas@db:5432/atlas
+      REDIS_URL: redis://redis:6379/0
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      DEMO_MODE: ${DEMO_MODE:-false}
+      PREWARM_GLOBAL: ${PREWARM_GLOBAL:-false}
+      ENRICH_ARTICLE_METADATA: ${ENRICH_ARTICLE_METADATA:-true}
+      METADATA_ENRICH_LIMIT: ${METADATA_ENRICH_LIMIT:-14}
+      GDELT_ENABLED: ${GDELT_ENABLED:-true}
+      GDELT_REQUEST_TIMEOUT_SECONDS: ${GDELT_REQUEST_TIMEOUT_SECONDS:-12}
+      GDELT_RETRY_ON_RATE_LIMIT: ${GDELT_RETRY_ON_RATE_LIMIT:-false}
+      GDELT_RATE_LIMIT_COOLDOWN_SECONDS: ${GDELT_RATE_LIMIT_COOLDOWN_SECONDS:-90}
+      NOMINATIM_USER_AGENT: ${NOMINATIM_USER_AGENT:-AtlasPulse/1.0 (geospatial news research)}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_MAX_STORIES: ${LLM_MAX_STORIES:-8}
+      NEWSAPI_KEY: ${NEWSAPI_KEY:-}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  atlas_pgdata:
+  atlas_redis:
